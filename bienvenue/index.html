@@ -185,15 +185,14 @@
 
     .dish {
       display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 12px;
-      padding: 14px 18px;
-      margin-bottom: 8px;
-      background: var(--warm);
-      border-radius: var(--r-sm);
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 8px;
+      padding: 0 8px;
+      margin-bottom: 34px;
     }
-    .dish-left { flex: 1; }
+    .dish-left { flex: none; }
     .dish-name {
       font-family: var(--font-display);
       font-size: 19px;
@@ -217,9 +216,9 @@
     }
     .dish-price {
       font-family: var(--font-display);
-      font-size: 17px;
-      font-weight: 400;
-      color: var(--earth);
+      font-size: 22px;
+      font-weight: 500;
+      color: var(--olive);
       white-space: nowrap;
       flex-shrink: 0;
     }
@@ -337,7 +336,8 @@
       font-family: var(--font-body);
     }
     .resto-body {
-      padding: 14px 16px;
+      padding: 18px 20px 22px;
+      text-align: center;
     }
     .resto-desc {
       font-size: 16px;
@@ -351,12 +351,13 @@
       display: flex;
       flex-direction: column;
       gap: 5px;
+      align-items: center;
       font-size: 15px;
       color: #555;
       letter-spacing: 0.01em;
       margin-bottom: 14px;
     }
-    .resto-meta span { display: flex; align-items: center; gap: 6px; }
+    .resto-meta span { display: flex; align-items: center; justify-content: center; gap: 6px; }
     .resto-cta {
       display: inline-block;
       background: #5C6E4A;
@@ -465,14 +466,14 @@
       </div>
 
       <div style="display:flex;flex-direction:column;gap:10px;">
-        <div style="background:var(--warm);border-radius:var(--r-md);padding:18px 20px;display:flex;align-items:center;gap:16px;">
+        <div style="background:var(--warm);border-radius:var(--r-md);padding:22px 20px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;">
           <span style="flex-shrink:0;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--earth)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
           <div>
             <p style="font-family:'Jost',sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--earth);margin-bottom:4px;"><span class="fr">Code portillon</span><span class="en">Gate code</span></p>
             <p style="font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;font-weight:400;color:var(--dark);letter-spacing:.18em;">0512</p>
           </div>
         </div>
-        <div style="background:var(--warm);border-radius:var(--r-md);padding:18px 20px;display:flex;align-items:center;gap:16px;">
+        <div style="background:var(--warm);border-radius:var(--r-md);padding:22px 20px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;">
           <i class="ph-thin ph-door-open" style="font-size:26px;color:var(--olive);" aria-hidden="true"></i>
           <div>
             <p style="font-family:'Jost',sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--earth);margin-bottom:4px;"><span class="fr">Pour sortir</span><span class="en">To exit</span></p>
