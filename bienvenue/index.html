@@ -129,9 +129,10 @@
     .section-title { text-align: center; position: relative; margin-bottom: 28px; }
     .section-title h2 {
       font-family: var(--font-display);
-      font-weight: 600;
-      font-size: 26px;
-      letter-spacing: 0.04em;
+      font-weight: 500;
+      font-size: 28px;
+      line-height: 1.2;
+      letter-spacing: 0.03em;
       color: var(--dark);
       display: inline-block;
     }
@@ -188,10 +189,12 @@
       justify-content: space-between;
       align-items: baseline;
       gap: 12px;
-      padding: 13px 0;
-      border-bottom: 1px solid var(--rule);
+      padding: 14px 18px;
+      margin-bottom: 8px;
+      background: var(--warm);
+      border: 1px solid rgba(122, 98, 72, 0.12);
+      border-radius: var(--r-sm);
     }
-    .dish:last-child { border-bottom: none; }
     .dish-left { flex: 1; }
     .dish-name {
       font-family: var(--font-display);
@@ -229,9 +232,8 @@
       letter-spacing: 0.16em;
       text-transform: uppercase;
       color: var(--earth);
-      margin: 22px 0 4px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid var(--rule);
+      margin: 28px 0 12px;
+      text-align: center;
     }
 
     .note-box {
@@ -424,16 +426,16 @@
     <div class="ornament"><span class="ornament-leaf">✦</span></div>
   </header>
 
-  <nav style="position:sticky;top:0;z-index:100;background:#5E6E52;display:flex;overflow-x:auto;scrollbar-width:none">
-    <a href="#acces" style="flex-shrink:0;padding:11px 13px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(247,242,234,.6);text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:6px;"><i class="ph-thin ph-key" style="font-size:15px;"></i> <span class="fr">Accès</span><span class="en">Access</span></a>
-    <a href="#wifi" style="flex-shrink:0;padding:11px 13px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(247,242,234,.6);text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:6px;"><i class="ph-thin ph-wifi-high" style="font-size:15px;"></i> WiFi</a>
-    <a href="#dejeuner" style="flex-shrink:0;padding:11px 13px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(247,242,234,.6);text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:6px;"><i class="ph-thin ph-coffee" style="font-size:15px;"></i> <span class="fr">Petit-déj</span><span class="en">Breakfast</span></a>
-    <a href="#diner" style="flex-shrink:0;padding:11px 13px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(247,242,234,.6);text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:6px;"><i class="ph-thin ph-fork-knife" style="font-size:15px;"></i> <span class="fr">Dîner</span><span class="en">Dinner</span></a>
-    <a href="#boissons" style="flex-shrink:0;padding:11px 13px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(247,242,234,.6);text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:6px;"><i class="ph-thin ph-wine" style="font-size:15px;"></i> <span class="fr">Boissons</span><span class="en">Drinks</span></a>
-    <a href="#resto" style="flex-shrink:0;padding:11px 13px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(247,242,234,.6);text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:6px;"><i class="ph-thin ph-map-pin" style="font-size:15px;"></i> <span class="fr">Sortir</span><span class="en">Going out</span></a>
-    <a href="#chambre" style="flex-shrink:0;padding:11px 13px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(247,242,234,.6);text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:6px;"><i class="ph-thin ph-credit-card" style="font-size:15px;"></i> <span class="fr">Chambre</span><span class="en">Room</span></a>
-    <a href="#contact" style="flex-shrink:0;padding:11px 13px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(247,242,234,.6);text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:6px;"><i class="ph-thin ph-chat-circle" style="font-size:15px;"></i> Contact</a>
-    <a href="#avis" style="flex-shrink:0;padding:11px 13px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(247,242,234,.6);text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:6px;"><i class="ph-thin ph-star" style="font-size:15px;"></i> <span class="fr">Avis</span><span class="en">Reviews</span></a>
+  <nav style="position:sticky;top:0;z-index:100;background:#5E6E52;display:flex;gap:6px;padding:8px 12px;border-radius:0 0 var(--r-md) var(--r-md);overflow-x:auto;scrollbar-width:none">
+    <a href="#acces" style="flex-shrink:0;padding:7px 14px;border:1px solid rgba(247,242,234,.25);border-radius:999px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(247,242,234,.6);text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:6px;"><i class="ph-thin ph-key" style="font-size:15px;"></i> <span class="fr">Accès</span><span class="en">Access</span></a>
+    <a href="#wifi" style="flex-shrink:0;padding:7px 14px;border:1px solid rgba(247,242,234,.25);border-radius:999px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(247,242,234,.6);text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:6px;"><i class="ph-thin ph-wifi-high" style="font-size:15px;"></i> WiFi</a>
+    <a href="#dejeuner" style="flex-shrink:0;padding:7px 14px;border:1px solid rgba(247,242,234,.25);border-radius:999px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(247,242,234,.6);text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:6px;"><i class="ph-thin ph-coffee" style="font-size:15px;"></i> <span class="fr">Petit-déj</span><span class="en">Breakfast</span></a>
+    <a href="#diner" style="flex-shrink:0;padding:7px 14px;border:1px solid rgba(247,242,234,.25);border-radius:999px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(247,242,234,.6);text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:6px;"><i class="ph-thin ph-fork-knife" style="font-size:15px;"></i> <span class="fr">Dîner</span><span class="en">Dinner</span></a>
+    <a href="#boissons" style="flex-shrink:0;padding:7px 14px;border:1px solid rgba(247,242,234,.25);border-radius:999px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(247,242,234,.6);text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:6px;"><i class="ph-thin ph-wine" style="font-size:15px;"></i> <span class="fr">Boissons</span><span class="en">Drinks</span></a>
+    <a href="#resto" style="flex-shrink:0;padding:7px 14px;border:1px solid rgba(247,242,234,.25);border-radius:999px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(247,242,234,.6);text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:6px;"><i class="ph-thin ph-map-pin" style="font-size:15px;"></i> <span class="fr">Sortir</span><span class="en">Going out</span></a>
+    <a href="#chambre" style="flex-shrink:0;padding:7px 14px;border:1px solid rgba(247,242,234,.25);border-radius:999px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(247,242,234,.6);text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:6px;"><i class="ph-thin ph-credit-card" style="font-size:15px;"></i> <span class="fr">Chambre</span><span class="en">Room</span></a>
+    <a href="#contact" style="flex-shrink:0;padding:7px 14px;border:1px solid rgba(247,242,234,.25);border-radius:999px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(247,242,234,.6);text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:6px;"><i class="ph-thin ph-chat-circle" style="font-size:15px;"></i> Contact</a>
+    <a href="#avis" style="flex-shrink:0;padding:7px 14px;border:1px solid rgba(247,242,234,.25);border-radius:999px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(247,242,234,.6);text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:6px;"><i class="ph-thin ph-star" style="font-size:15px;"></i> <span class="fr">Avis</span><span class="en">Reviews</span></a>
   </nav>
 
   <div id="lang-toggle" style="position:fixed;top:9px;right:10px;z-index:9999;">
@@ -474,7 +476,7 @@
           </div>
         </div>
         <div style="background:var(--warm);border:1px solid var(--sand);border-radius:var(--r-md);padding:18px 20px;display:flex;align-items:center;gap:16px;">
-          <span style="font-size:22px;">🔵</span>
+          <i class="ph-thin ph-door-open" style="font-size:26px;color:var(--olive);" aria-hidden="true"></i>
           <div>
             <p style="font-family:'Jost',sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--earth);margin-bottom:4px;"><span class="fr">Pour sortir</span><span class="en">To exit</span></p>
             <p style="font-family:'Cormorant Garamond',Georgia,serif;font-size:18px;color:var(--dark);"><span class="fr">Appuyez sur le petit bouton bleu à côté du portillon</span><span class="en">Press the small blue button next to the gate</span></p>
