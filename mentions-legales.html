@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr" class="lang-fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, follow" />
+  <title>Mentions légales — La Ferme Fanost</title>
+  <link rel="icon" href="/photos/favicon.jpg">
+  <link href="/fonts/fonts.css?v=1" rel="stylesheet" />
+
+  <style>
+    :root {
+      --cream:  #F7F2EA;
+      --warm:   #EDE4D3;
+      --sand:   #C9B99A;
+      --earth:  #7A6248;
+      --dark:   #2E2218;
+      --green:  #5C6E4A;
+      --rule:   rgba(122, 98, 72, 0.2);
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-body:    'Jost', sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--cream);
+      color: var(--dark);
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .lang-fr .en { display: none !important; }
+    .lang-en .fr { display: none !important; }
+
+    /* ─── Header ─── */
+    .header {
+      background: var(--green);
+      text-align: center;
+      padding: 28px 24px 24px;
+    }
+    .header a {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 300;
+      letter-spacing: 0.08em;
+      color: #fff;
+      text-decoration: none;
+      opacity: 0.9;
+    }
+    .header a:hover { opacity: 1; }
+    .header-title {
+      font-family: var(--font-body);
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.6);
+      margin-top: 10px;
+    }
+
+    /* ─── Lang toggle ─── */
+    #lang-toggle {
+      position: fixed;
+      top: 10px;
+      right: 12px;
+      z-index: 9999;
+    }
+    #lang-toggle button {
+      font-family: var(--font-body);
+      font-size: 10px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: rgba(247,242,234,0.9);
+      background: rgba(92,110,74,0.88);
+      border: none;
+      border-radius: 2px;
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+
+    /* ─── Content ─── */
+    .page {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 52px 28px 80px;
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: 32px;
+      font-weight: 600;
+      color: var(--dark);
+      letter-spacing: 0.02em;
+      margin-bottom: 8px;
+    }
+    .update-date {
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--sand);
+      margin-bottom: 48px;
+    }
+
+    h2 {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--dark);
+      margin: 40px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.75;
+      color: var(--earth);
+      margin-bottom: 14px;
+    }
+
+    a {
+      color: var(--green);
+      text-decoration: underline;
+      text-decoration-color: rgba(92,110,74,0.4);
+    }
+    a:hover { text-decoration-color: var(--green); }
+
+    .highlight-box {
+      background: var(--warm);
+      border-left: 3px solid var(--sand);
+      padding: 16px 20px;
+      margin: 24px 0;
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-style: italic;
+      line-height: 1.7;
+      color: var(--earth);
+    }
+
+    ul {
+      margin: 10px 0 14px 20px;
+    }
+    ul li {
+      font-size: 16px;
+      color: var(--earth);
+      line-height: 1.75;
+      margin-bottom: 4px;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 52px;
+      font-family: var(--font-body);
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--green);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(92,110,74,0.3);
+      padding-bottom: 2px;
+    }
+    .back-link:hover { border-bottom-color: var(--green); }
+  </style>
+
+  <script>
+    (function(){
+      var lang = localStorage.getItem('lang') || 'fr';
+      var cl = document.documentElement.className || '';
+      cl = cl.replace(/\blang-(?:fr|en)\b/g, '').trim();
+      document.documentElement.className = cl + (cl ? ' ' : '') + 'lang-' + lang;
+      document.addEventListener('DOMContentLoaded', function() {
+        document.querySelectorAll('.lang-btn').forEach(function(b){ b.textContent = lang === 'fr' ? 'EN' : 'FR'; });
+      });
+    })();
+    function toggleLang() {
+      var cur = localStorage.getItem('lang') || 'fr';
+      var next = cur === 'fr' ? 'en' : 'fr';
+      localStorage.setItem('lang', next);
+      var cl = document.documentElement.className;
+      document.documentElement.className = cl.replace(/\blang-(?:fr|en)\b/g, '').trim() + ' lang-' + next;
+      document.querySelectorAll('.lang-btn').forEach(function(b){ b.textContent = next === 'fr' ? 'EN' : 'FR'; });
+    }
+  </script>
+</head>
+<body>
+  <div id="lang-toggle">
+    <button class="lang-btn" onclick="toggleLang()">EN</button>
+  </div>
+  <header class="header">
+    <a href="/"><span class="fr">← La Ferme Fanost</span><span class="en">← La Ferme Fanost</span></a>
+    <div class="header-title"><span class="fr">Mentions légales</span><span class="en">Legal Notice</span></div>
+  </header>
+  <div class="page">
+    <h1><span class="fr">Mentions légales</span><span class="en">Legal Notice</span></h1>
+    <p class="update-date"><span class="fr">Dernière mise à jour : décembre 2026</span><span class="en">Last updated: December 2026</span></p>
+
+    <h2><span class="fr">Éditeur du site</span><span class="en">Site Publisher</span></h2>
+    <p><span class="fr">SASU La Ferme Fanost, société par actions simplifiée unipersonnelle au capital de 1 000 €, immatriculée au RCS d’Évry sous le numéro 942 623 422 (SIRET 942 623 422 00014).<br>
+      Siège social : 4 rue Charles Fanost, 91420 Morangis, France.<br>
+      Téléphone : <a href="tel:+33620312119">06 20 31 21 19</a> · E-mail : <a href="mailto:lafermefanost@gmail.com">lafermefanost@gmail.com</a></span><span class="en">SASU La Ferme Fanost, a French single-shareholder simplified joint-stock company (SASU) with a share capital of €1,000, registered with the Évry Trade and Companies Register under number 942 623 422 (SIRET 942 623 422 00014).<br>
+      Registered office: 4 rue Charles Fanost, 91420 Morangis, France.<br>
+      Phone: <a href="tel:+33620312119">+33 6 20 31 21 19</a> · Email: <a href="mailto:lafermefanost@gmail.com">lafermefanost@gmail.com</a></span></p>
+
+    <h2><span class="fr">Directeur de la publication</span><span class="en">Publication Director</span></h2>
+    <p><span class="fr">M. César Jean Claude Marandin, Président de la SASU La Ferme Fanost.</span><span class="en">Mr César Jean Claude Marandin, President of SASU La Ferme Fanost.</span></p>
+
+    <h2><span class="fr">Hébergement</span><span class="en">Hosting</span></h2>
+    <p><span class="fr">Site hébergé par Cloudflare, Inc. (service Cloudflare Pages), 101 Townsend Street, San Francisco, CA 94107, États-Unis — téléphone : +1 650 319 8930 — <a href="https://www.cloudflare.com" target="_blank" rel="noopener">cloudflare.com</a>.</span><span class="en">Hosted by Cloudflare, Inc. (Cloudflare Pages service), 101 Townsend Street, San Francisco, CA 94107, United States — phone: +1 650 319 8930 — <a href="https://www.cloudflare.com" target="_blank" rel="noopener">cloudflare.com</a>.</span></p>
+
+    <h2><span class="fr">Propriété intellectuelle</span><span class="en">Intellectual Property</span></h2>
+    <p><span class="fr">Les textes, photographies, logos et éléments graphiques de ce site sont la propriété de la SASU La Ferme Fanost, sauf mention contraire. Toute reproduction sans autorisation écrite est interdite.</span><span class="en">The texts, photographs, logos and graphic elements of this site are the property of SASU La Ferme Fanost unless otherwise stated. Any reproduction without written permission is prohibited.</span></p>
+
+    <h2><span class="fr">Données personnelles</span><span class="en">Personal Data</span></h2>
+    <p><span class="fr">Voir notre <a href="/politique-de-confidentialite.html">politique de confidentialité</a>.</span><span class="en">See our <a href="/politique-de-confidentialite.html">privacy policy</a>.</span></p>
+
+    <a class="back-link" href="/"><span class="fr">← Retour au site</span><span class="en">← Back to site</span></a>
+  </div>
+</body>
+</html>
